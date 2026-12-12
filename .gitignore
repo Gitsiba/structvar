@@ -1,0 +1,26 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Data & Model Caches
+cache/
+data/raw/*
+!data/raw/.gitkeep
+*.cif
+*.pdb
+*.pt
+*.pth
+*.vcf
+*.vcf.gz
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store

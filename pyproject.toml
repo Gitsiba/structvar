@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "structvar"
+version = "0.1.0"
+description = "Zero-shot missense variant pathogenicity prediction fusing ESM-2 protein language models and 3D AlphaFold structural microenvironments."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1.0",
+    "fair-esm>=2.0.0",
+    "biopython>=1.83",
+    "numpy>=1.26.0",
+    "scipy>=1.11.0",
+    "pandas>=2.1.0",
+    "requests>=2.31.0",
+    "typer>=0.9.0",
+    "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+app = [
+    "streamlit>=1.32.0",
+    "py3Dmol>=2.0.4",
+    "stmol>=0.0.9",
+]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.3.0",
+    "scikit-learn>=1.4.0",
+    "matplotlib>=3.8.0",
+]
+
+[project.scripts]
+structvar = "structvar.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

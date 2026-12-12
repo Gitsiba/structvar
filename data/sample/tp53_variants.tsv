@@ -1,0 +1,6 @@
+gene	uniprot_id	chrom	pos_grch38	ref	alt	hgvs_p	clinvar_label
+TP53	P04637	17	7675088	C	T	R175H	Pathogenic
+TP53	P04637	17	7674220	C	T	R248Q	Pathogenic
+TP53	P04637	17	7673802	C	T	R273H	Pathogenic
+TP53	P04637	17	7676154	G	C	P72R	Benign
+TP53	P04637	17	7674872	C	T	V217M	Benign
