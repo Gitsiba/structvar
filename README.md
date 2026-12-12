@@ -1,4 +1,4 @@
- """# StructVar: Zero-Shot 3D Structural Variant Effect Predictor
+  StructVar: Zero-Shot 3D Structural Variant Effect Predictor
 
 [![CI Pipeline](https://github.com/Gitsiba/structvar/actions/workflows/ci.yml/badge.svg)](https://github.com/Gitsiba/structvar/actions/workflows/ci.yml)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
